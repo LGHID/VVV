@@ -1,10 +1,6 @@
 #EXTM3U
 #EXTINF:-1 group-title="接口信息",更新地址https://github.com/Jsnzkpg/Jsnzkpg
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️ TG频道@stymei",☁️官网地址jsnzkpg.com
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/100ef6b1daa5461ba5cd1d6daf434a74.png" group-title="赛事回放",11-18 01:00 国际友谊 克罗地亚U21 vs 德国U21 (3-2) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d9f23c725001834828799255557/playlist_eof.m3u8?t=6afd48b4&us=709cda2391&sign=52a6bc0a999c4f799b7616b3c0bdeac2
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/7ee25ad1863a6d376abebd6013c03cab.png" group-title="赛事回放",11-18 01:00 欧篮联 特拉维夫马卡比 vs 奥林匹亚科斯 (95-97) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fe03fb505001834828789954613/playlist_eof.m3u8?t=6afd494f&us=2dbded9e0c&sign=a9bb941a841d7a2a84642a2216ea86ee
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV1%E7%BB%BC%E5%90%88.png" group-title="🇨🇳央卫视频道",CCTV1综合
 http://8.137.121.66:20241/608807420
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV2%E8%B4%A2%E7%BB%8F.png" group-title="🇨🇳央卫视频道",CCTV2财经
@@ -261,6 +257,188 @@ http://8.137.121.66:20241/959986618
 http://8.137.121.66:20241/958475356
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%A2%A8%E5%9B%AD%E9%A2%91%E9%81%93.png" group-title="🇨🇳央卫视频道",梨园频道
 http://8.137.121.66:20241/961930369
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-1%20%E7%BB%BC%E5%90%88.png" group-title="🇨🇳央视频自建",CCTV-1 综合
+https://yshipin.pages.dev/play/cctv1
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-1%20%E7%BB%BC%E5%90%88%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-1 综合 (备用)
+https://yshipin.pages.dev/play/cctv1?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-2%20%E8%B4%A2%E7%BB%8F.png" group-title="🇨🇳央视频自建",CCTV-2 财经
+https://yshipin.pages.dev/play/cctv2
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-2%20%E8%B4%A2%E7%BB%8F%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-2 财经 (备用)
+https://yshipin.pages.dev/play/cctv2?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-3%20%E7%BB%BC%E8%89%BA.png" group-title="🇨🇳央视频自建",CCTV-3 综艺
+https://yshipin.pages.dev/play/cctv3
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-3%20%E7%BB%BC%E8%89%BA%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-3 综艺 (备用)
+https://yshipin.pages.dev/play/cctv3?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-4%20%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png" group-title="🇨🇳央视频自建",CCTV-4 中文国际
+https://yshipin.pages.dev/play/cctv4
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-4%20%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-4 中文国际 (备用)
+https://yshipin.pages.dev/play/cctv4?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-5%20%E4%BD%93%E8%82%B2.png" group-title="🇨🇳央视频自建",CCTV-5 体育
+https://yshipin.pages.dev/play/cctv5
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-5%20%E4%BD%93%E8%82%B2%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-5 体育 (备用)
+https://yshipin.pages.dev/play/cctv5?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-5%2B%20%E4%BD%93%E8%82%B2%E8%B5%9B%E4%BA%8B.png" group-title="🇨🇳央视频自建",CCTV-5+ 体育赛事
+https://yshipin.pages.dev/play/cctv5p
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-5%2B%20%E4%BD%93%E8%82%B2%E8%B5%9B%E4%BA%8B%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-5+ 体育赛事 (备用)
+https://yshipin.pages.dev/play/cctv5p?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-6%20%E7%94%B5%E5%BD%B1.png" group-title="🇨🇳央视频自建",CCTV-6 电影
+https://yshipin.pages.dev/play/cctv6
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-7%20%E5%9B%BD%E9%98%B2%E5%86%9B%E4%BA%8B.png" group-title="🇨🇳央视频自建",CCTV-7 国防军事
+https://yshipin.pages.dev/play/cctv7
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-7%20%E5%9B%BD%E9%98%B2%E5%86%9B%E4%BA%8B%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-7 国防军事 (备用)
+https://yshipin.pages.dev/play/cctv7?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-8%20%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="🇨🇳央视频自建",CCTV-8 电视剧
+https://yshipin.pages.dev/play/cctv8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-8%20%E7%94%B5%E8%A7%86%E5%89%A7%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-8 电视剧 (备用)
+https://yshipin.pages.dev/play/cctv8?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-9%20%E7%BA%AA%E5%BD%95.png" group-title="🇨🇳央视频自建",CCTV-9 纪录
+https://yshipin.pages.dev/play/cctv9
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-9%20%E7%BA%AA%E5%BD%95%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-9 纪录 (备用)
+https://yshipin.pages.dev/play/cctv9?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-10%20%E7%A7%91%E6%95%99.png" group-title="🇨🇳央视频自建",CCTV-10 科教
+https://yshipin.pages.dev/play/cctv10
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-10%20%E7%A7%91%E6%95%99%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-10 科教 (备用)
+https://yshipin.pages.dev/play/cctv10?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-11%20%E6%88%8F%E6%9B%B2.png" group-title="🇨🇳央视频自建",CCTV-11 戏曲
+https://yshipin.pages.dev/play/cctv11
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-11%20%E6%88%8F%E6%9B%B2%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-11 戏曲 (备用)
+https://yshipin.pages.dev/play/cctv11?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-12%20%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" group-title="🇨🇳央视频自建",CCTV-12 社会与法
+https://yshipin.pages.dev/play/cctv12
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-12%20%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-12 社会与法 (备用)
+https://yshipin.pages.dev/play/cctv12?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-13%20%E6%96%B0%E9%97%BB.png" group-title="🇨🇳央视频自建",CCTV-13 新闻
+https://yshipin.pages.dev/play/cctv13
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-13%20%E6%96%B0%E9%97%BB%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-13 新闻 (备用)
+https://yshipin.pages.dev/play/cctv13?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-14%20%E5%B0%91%E5%84%BF.png" group-title="🇨🇳央视频自建",CCTV-14 少儿
+https://yshipin.pages.dev/play/cctv14
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-14%20%E5%B0%91%E5%84%BF%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-14 少儿 (备用)
+https://yshipin.pages.dev/play/cctv14?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-15%20%E9%9F%B3%E4%B9%90.png" group-title="🇨🇳央视频自建",CCTV-15 音乐
+https://yshipin.pages.dev/play/cctv15
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-15%20%E9%9F%B3%E4%B9%90%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-15 音乐 (备用)
+https://yshipin.pages.dev/play/cctv15?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-16%20%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B.png" group-title="🇨🇳央视频自建",CCTV-16 奥林匹克
+https://yshipin.pages.dev/play/cctv16
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-16%20%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-16 奥林匹克 (备用)
+https://yshipin.pages.dev/play/cctv16?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-17%20%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91.png" group-title="🇨🇳央视频自建",CCTV-17 农业农村
+https://yshipin.pages.dev/play/cctv17
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-17%20%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-17 农业农村 (备用)
+https://yshipin.pages.dev/play/cctv17?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",北京卫视
+https://yshipin.pages.dev/play/bjws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",江苏卫视
+https://yshipin.pages.dev/play/jsws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",东方卫视
+https://yshipin.pages.dev/play/dfws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",浙江卫视
+https://yshipin.pages.dev/play/zjws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",湖南卫视
+https://yshipin.pages.dev/play/hnws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",湖北卫视
+https://yshipin.pages.dev/play/hbws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",广东卫视
+https://yshipin.pages.dev/play/gdws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",广西卫视
+https://yshipin.pages.dev/play/gxws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",黑龙江卫视
+https://yshipin.pages.dev/play/hljws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",海南卫视
+https://yshipin.pages.dev/play/hainanws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",重庆卫视
+https://yshipin.pages.dev/play/cqws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",深圳卫视
+https://yshipin.pages.dev/play/szws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",四川卫视
+https://yshipin.pages.dev/play/scws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",河南卫视
+https://yshipin.pages.dev/play/henanws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",东南卫视
+https://yshipin.pages.dev/play/dnws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",贵州卫视
+https://yshipin.pages.dev/play/gzws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",江西卫视
+https://yshipin.pages.dev/play/jxws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",辽宁卫视
+https://yshipin.pages.dev/play/lnws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",安徽卫视
+https://yshipin.pages.dev/play/ahws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",河北卫视
+https://yshipin.pages.dev/play/hebws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",山东卫视
+https://yshipin.pages.dev/play/sdws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",天津卫视
+https://yshipin.pages.dev/play/tjws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",吉林卫视
+https://yshipin.pages.dev/play/jlws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",陕西卫视
+https://yshipin.pages.dev/play/saxws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",宁夏卫视
+https://yshipin.pages.dev/play/nxws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",内蒙古卫视
+https://yshipin.pages.dev/play/nmgws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",云南卫视
+https://yshipin.pages.dev/play/ynws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",山西卫视
+https://yshipin.pages.dev/play/shanxiws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",青海卫视
+https://yshipin.pages.dev/play/qhws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",西藏卫视
+https://yshipin.pages.dev/play/xizangws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="🇨🇳央视频自建",新疆卫视
+https://yshipin.pages.dev/play/xjws
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CETV-1.png" group-title="🇨🇳央视频自建",CETV-1
+https://yshipin.pages.dev/play/cetv1
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CGTN%20%E8%8B%B1%E8%AF%AD.png" group-title="🇨🇳央视频自建",CGTN 英语
+https://yshipin.pages.dev/play/cgtn
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CGTN%20%E8%8B%B1%E8%AF%AD%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CGTN 英语 (备用)
+https://yshipin.pages.dev/play/cgtn?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CGTN%20%E6%B3%95%E8%AF%AD.png" group-title="🇨🇳央视频自建",CGTN 法语
+https://yshipin.pages.dev/play/cgtnfr
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CGTN%20%E6%B3%95%E8%AF%AD%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CGTN 法语 (备用)
+https://yshipin.pages.dev/play/cgtnfr?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CGTN%20%E4%BF%84%E8%AF%AD.png" group-title="🇨🇳央视频自建",CGTN 俄语
+https://yshipin.pages.dev/play/cgtnru
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CGTN%20%E4%BF%84%E8%AF%AD%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CGTN 俄语 (备用)
+https://yshipin.pages.dev/play/cgtnru?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CGTN%20%E9%98%BF%E6%8B%89%E4%BC%AF%E8%AF%AD.png" group-title="🇨🇳央视频自建",CGTN 阿拉伯语
+https://yshipin.pages.dev/play/cgtnar
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CGTN%20%E9%98%BF%E6%8B%89%E4%BC%AF%E8%AF%AD%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CGTN 阿拉伯语 (备用)
+https://yshipin.pages.dev/play/cgtnar?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CGTN%20%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AF%AD.png" group-title="🇨🇳央视频自建",CGTN 西班牙语
+https://yshipin.pages.dev/play/cgtnes
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CGTN%20%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AF%AD%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CGTN 西班牙语 (备用)
+https://yshipin.pages.dev/play/cgtnes?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CGTN%20%E7%BA%AA%E5%BD%95.png" group-title="🇨🇳央视频自建",CGTN 纪录
+https://yshipin.pages.dev/play/cgtndoc
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CGTN%20%E7%BA%AA%E5%BD%95%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CGTN 纪录 (备用)
+https://yshipin.pages.dev/play/cgtndoc?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CGTN%20%E8%8B%B1%E8%AF%AD%E5%A4%87%E7%94%A8.png" group-title="🇨🇳央视频自建",CGTN 英语备用
+https://yshipin.pages.dev/play/cgtnen
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-4K%20%E8%B6%85%E9%AB%98%E6%B8%85.png" group-title="🇨🇳央视频自建",CCTV-4K 超高清
+https://yshipin.pages.dev/play/cctv4k
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-4K%20%E8%B6%85%E9%AB%98%E6%B8%85%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-4K 超高清 (备用)
+https://yshipin.pages.dev/play/cctv4k?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-8K%20%E8%B6%85%E9%AB%98%E6%B8%85.png" group-title="🇨🇳央视频自建",CCTV-8K 超高清
+https://yshipin.pages.dev/play/cctv8k
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-8K%20%E8%B6%85%E9%AB%98%E6%B8%85%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-8K 超高清 (备用)
+https://yshipin.pages.dev/play/cctv8k?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-16%204K.png" group-title="🇨🇳央视频自建",CCTV-16 4K
+https://yshipin.pages.dev/play/cctv164k
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-16%204K%20(%E5%A4%87%E7%94%A8).png" group-title="🇨🇳央视频自建",CCTV-16 4K (备用)
+https://yshipin.pages.dev/play/cctv164k?src=ysptp
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV%20%E9%A3%8E%E4%BA%91%E5%89%A7%E5%9C%BA.png" group-title="🇨🇳央视频自建",CCTV 风云剧场
+https://yshipin.pages.dev/play/cctvfyjc
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV%20%E7%AC%AC%E4%B8%80%E5%89%A7%E5%9C%BA.png" group-title="🇨🇳央视频自建",CCTV 第一剧场
+https://yshipin.pages.dev/play/cctvdyjc
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV%20%E6%80%80%E6%97%A7%E5%89%A7%E5%9C%BA.png" group-title="🇨🇳央视频自建",CCTV 怀旧剧场
+https://yshipin.pages.dev/play/cctvhjjc
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%9B%BD%E5%AD%A6%E9%A2%91%E9%81%93.png" group-title="🇨🇳央视频自建",国学频道
+https://yshipin.pages.dev/play/guoxue
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-4K%20%E5%A4%87%E7%94%A8.png" group-title="🇨🇳央视频自建",CCTV-4K 备用
+https://yshipin.pages.dev/play/cctv4kb
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" group-title="🇨🇳广东频道",广东珠江
 http://218.13.138.139:59901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="🇨🇳广东频道",嘉佳卡通
